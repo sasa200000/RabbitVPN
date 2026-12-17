@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The Windows app's colors (src/renderer/src/styles.css); ui/Theme.kt has the full set. -->
+    <color name="background">#07070A</color>
+    <!-- The logo blue. -->
+    <color name="primary">#0B0B12</color>
+    <!-- The logo blue, lightened for text and icons on the dark screen. -->
+    <color name="brand">#FFD60A</color>
+</resources>
