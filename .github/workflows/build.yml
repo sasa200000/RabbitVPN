@@ -135,7 +135,7 @@ jobs:
       - name: Upload the release APKs (unsigned)
         uses: actions/upload-artifact@v4
         with:
-          name: Bridge-android-release-unsigned
+          name: RabbitVPN-android-release-unsigned
           path: app/build/outputs/apk/release/*.apk
           compression-level: 0
       - name: Upload the test APKs

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs ConnectTest on the emulator. `am instrument` exits 0 even when tests fail, so its output decides.
 set -u
-app=io.github.m4hdisa.bridge
+app=com.rabbitvpn.app
 adb install -r apks/debug/app-x86_64-debug.apk
 adb install -r apks/androidTest/debug/app-debug-androidTest.apk
 # Nobody can tap "OK" on the VPN and notification prompts.

@@ -1,7 +1,7 @@
 // Writes Icons.kt for Bridge for Android from the icon sets the Windows app uses:
 // Lucide (ISC) for everything, Phosphor (MIT) for the navigation bar, as in the Windows sidebar.
 // Usage, with Bridge-app checked out and its packages installed:
-//   node tools/gen-icons.mjs ../bridge-app app/src/main/java/io/github/m4hdisa/bridge/ui/Icons.kt
+//   node tools/gen-icons.mjs ../bridge-app app/src/main/java/com/rabbitvpn/app/ui/Icons.kt
 import { pathToFileURL } from 'node:url'
 import { writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
@@ -103,7 +103,7 @@ for (const [name, file] of Object.entries(phosphor)) {
 }
 void React
 
-writeFileSync(out, `package io.github.m4hdisa.bridge.ui
+writeFileSync(out, `package com.rabbitvpn.app.ui
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
